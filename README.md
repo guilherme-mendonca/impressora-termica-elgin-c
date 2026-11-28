@@ -121,7 +121,6 @@ impressora.exe
 
 ## 👥 Autores
  
-- Guilherme Mendonça
-- Leonardo Coutinho
+- Guilherme Silva Mendonça
+- Leonardo Coutinho do Carmo
 - Miguel Dutra Sousa
- --
